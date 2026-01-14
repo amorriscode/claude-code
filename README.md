@@ -71,6 +71,10 @@ We have implemented several safeguards to protect your data, including limited r
 
 For full details, please review our [Commercial Terms of Service](https://www.anthropic.com/legal/commercial-terms) and [Privacy Policy](https://www.anthropic.com/legal/privacy).
 
+## A Little Coding Humor
+
+Why do programmers prefer dark mode? Because light attracts bugs.
+
 ## Test Line
 
 This is a test line added to the docs.
